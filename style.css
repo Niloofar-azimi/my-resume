@@ -1,0 +1,529 @@
+
+/* تنظیمات کلی */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #080f20;
+    color: #f1f5ff;
+    line-height: 1.9;
+    direction: rtl;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 85%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* هدر و منو */
+.header {
+    background-color: rgba(8, 15, 32, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #70a5ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #9aa9c3;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #70a5ff;
+}
+
+.nav-button {
+    border: 1px solid #4169e1;
+    padding: 9px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #4169e1;
+}
+
+/* بخش معرفی */
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 70px 0;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-label,
+.section-heading span,
+.contact-box > span {
+    color: #70a5ff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: 68px;
+    line-height: 1.5;
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #70a5ff;
+}
+
+.hero h2 {
+    color: #c1d3f5;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.hero-content > p {
+    color: #9aa9c3;
+    max-width: 570px;
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #4169e1;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #3156c5;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.btn-secondary:hover {
+    border-color: #70a5ff;
+    color: #70a5ff;
+}
+
+.social-links {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.social-links a {
+    color: #9aa9c3;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #70a5ff;
+}
+
+/* کارت پروفایل */
+.hero-card {
+    background: linear-gradient(145deg, #162746, #101a30);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 18px;
+    padding: 40px 30px;
+    width: 310px;
+    min-width: 270px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* عکس پروفایل */
+.profile-circle {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #4169e1;
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-card h3 {
+    font-size: 21px;
+}
+
+.hero-card > p {
+    color: #9aa9c3;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.availability {
+    margin-top: 25px;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    color: #b9c9e6;
+}
+
+.availability span {
+    width: 8px;
+    height: 8px;
+    background-color: #4ade80;
+    display: inline-block;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+
+/* بخش‌های عمومی */
+.section {
+    padding: 90px 0 30px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin-top: 8px;
+}
+
+.about-box {
+    background-color: #0e1930;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.about-box p {
+    color: #9aa9c3;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* مهارت‌ها */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    background-color: #121f38;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    padding: 25px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #4169e1;
+}
+
+.skill-card h3 {
+    font-size: 17px;
+    color: #70a5ff;
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    color: #9aa9c3;
+    font-size: 12px;
+}
+
+/* پروژه‌ها */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #121f38;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: #4169e1;
+}
+
+.project-number {
+    color: #70a5ff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.project-card h3 {
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.project-card > p {
+    color: #9aa9c3;
+    font-size: 13px;
+    min-height: 110px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.tags span {
+    background-color: rgba(65, 105, 225, 0.15);
+    color: #a9c5ff;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+.project-link {
+    color: #70a5ff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.project-link:hover {
+    color: white;
+}
+
+/* تحصیلات */
+.education-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background-color: #0e1930;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.education-dot {
+    width: 13px;
+    height: 13px;
+    background-color: #70a5ff;
+    border-radius: 50%;
+    margin-top: 8px;
+    flex-shrink: 0;
+}
+
+.education-label {
+    color: #70a5ff;
+    font-size: 11px;
+}
+
+.education-card h3 {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.education-card p {
+    color: #9aa9c3;
+    font-size: 14px;
+}
+
+.education-status {
+    display: inline-block;
+    margin-top: 15px;
+    color: #8edbb0;
+    font-size: 12px;
+}
+
+/* تماس با من */
+.contact-box {
+    text-align: center;
+    padding: 65px 25px;
+    background: linear-gradient(135deg, #132749, #101a32);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 15px;
+}
+
+.contact-box h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.contact-box p {
+    color: #9aa9c3;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.github-link {
+    display: block;
+    margin-top: 25px;
+    color: #70a5ff;
+    font-size: 13px;
+}
+
+/* فوتر */
+.footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+    margin-top: 100px;
+    padding: 25px 7.5%;
+    display: flex;
+    justify-content: space-between;
+    color: #9aa9c3;
+    font-size: 12px;
+}
+
+.footer a:hover {
+    color: #70a5ff;
+}
+
+/* تبلت */
+@media (max-width: 900px) {
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* موبایل */
+@media (max-width: 650px) {
+    .navbar {
+        height: auto;
+        padding: 20px 0;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a,
+    .nav-button {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 65px;
+    }
+
+    .hero-buttons,
+    .social-links {
+        justify-content: center;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 310px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .section {
+        padding-top: 65px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card > p {
+        min-height: auto;
+    }
+
+    .contact-box h2 {
+        font-size: 25px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        text-align: center;
+    }
+}
